@@ -1,308 +1,308 @@
 {
     "year": 2026,
-    "week": 12,
+    "week": 13,
     "season_complete": false,
     "playoff_team_count": 6,
     "champion": null,
     "true_standings": [
         {
+            "team": "malamorgan6",
+            "logo_url": "https://sleepercdn.com/avatars/thumbs/4f4090e5e9c3941414db40a871e3e909",
+            "actual_rank": 2,
+            "actual_record": "9-3-0",
+            "true_record": "77-31-0",
+            "true_win_pct": 0.713,
+            "expected_wins": 8.56,
+            "pf": 1545.2
+        },
+        {
             "team": "Seattle Mudkipz",
             "logo_url": "https://sleepercdn.com/avatars/thumbs/d7b22bd091ecba1cb1a8f0be604bd218",
-            "actual_rank": 2,
-            "actual_record": "8-3-0",
-            "true_record": "70-29-0",
-            "true_win_pct": 0.707,
-            "expected_wins": 7.78,
-            "pf": 1397.25
+            "actual_rank": 3,
+            "actual_record": "8-4-0",
+            "true_record": "76-32-0",
+            "true_win_pct": 0.704,
+            "expected_wins": 8.44,
+            "pf": 1520.05
         },
         {
             "team": "To Infinity and Bijan",
             "logo_url": "https://sleepercdn.com/avatars/thumbs/950ec1ee6010115a99db575200ce1765",
             "actual_rank": 4,
-            "actual_record": "7-4-0",
-            "true_record": "69-30-0",
-            "true_win_pct": 0.697,
-            "expected_wins": 7.67,
-            "pf": 1393.2
-        },
-        {
-            "team": "malamorgan6",
-            "logo_url": "https://sleepercdn.com/avatars/thumbs/4f4090e5e9c3941414db40a871e3e909",
-            "actual_rank": 3,
-            "actual_record": "8-3-0",
-            "true_record": "69-30-0",
-            "true_win_pct": 0.697,
-            "expected_wins": 7.67,
-            "pf": 1390.35
-        },
-        {
-            "team": "JSN FC",
-            "logo_url": "https://sleepercdn.com/avatars/thumbs/f3669911ca1dce15d7aad6af285ab2da",
-            "actual_rank": 1,
-            "actual_record": "9-2-0",
-            "true_record": "60-39-0",
-            "true_win_pct": 0.606,
-            "expected_wins": 6.67,
-            "pf": 1354.05
+            "actual_record": "7-5-0",
+            "true_record": "71-37-0",
+            "true_win_pct": 0.657,
+            "expected_wins": 7.89,
+            "pf": 1496.0
         },
         {
             "team": "Chase & Chase",
             "logo_url": "https://sleepercdn.com/avatars/thumbs/82aec8e811b839b8ec25d7b458afd57b",
             "actual_rank": 5,
-            "actual_record": "5-6-0",
-            "true_record": "57-42-0",
-            "true_win_pct": 0.576,
-            "expected_wins": 6.33,
-            "pf": 1266.6
+            "actual_record": "6-6-0",
+            "true_record": "66-42-0",
+            "true_win_pct": 0.611,
+            "expected_wins": 7.33,
+            "pf": 1437.15
+        },
+        {
+            "team": "JSN FC",
+            "logo_url": "https://sleepercdn.com/avatars/thumbs/f3669911ca1dce15d7aad6af285ab2da",
+            "actual_rank": 1,
+            "actual_record": "10-2-0",
+            "true_record": "63-45-0",
+            "true_win_pct": 0.583,
+            "expected_wins": 7.0,
+            "pf": 1466.35
         },
         {
             "team": "Bear Jordan",
             "logo_url": "https://sleepercdn.com/avatars/thumbs/4f4090e5e9c3941414db40a871e3e909",
             "actual_rank": 6,
-            "actual_record": "5-6-0",
-            "true_record": "48-51-0",
-            "true_win_pct": 0.485,
-            "expected_wins": 5.33,
-            "pf": 1228.1
-        },
-        {
-            "team": "baldy",
-            "logo_url": "https://sleepercdn.com/avatars/thumbs/b3338675f635c2c1f42b469621d38ec6",
-            "actual_rank": 7,
-            "actual_record": "4-7-0",
-            "true_record": "40-59-0",
-            "true_win_pct": 0.404,
-            "expected_wins": 4.44,
-            "pf": 1237.9
+            "actual_record": "5-7-0",
+            "true_record": "52-56-0",
+            "true_win_pct": 0.481,
+            "expected_wins": 5.78,
+            "pf": 1344.75
         },
         {
             "team": "YaySports!",
             "logo_url": "https://sleepercdn.com/avatars/thumbs/7572250c2fb084c434fed0e82229e183",
-            "actual_rank": 8,
-            "actual_record": "4-7-0",
-            "true_record": "38-61-0",
-            "true_win_pct": 0.384,
-            "expected_wins": 4.22,
-            "pf": 1162.5
+            "actual_rank": 7,
+            "actual_record": "5-7-0",
+            "true_record": "45-63-0",
+            "true_win_pct": 0.417,
+            "expected_wins": 5.0,
+            "pf": 1314.2
         },
         {
-            "team": "Darkside12",
-            "logo_url": "https://sleepercdn.com/avatars/thumbs/8eb8f8bf999945d523f2c4033f70473e",
-            "actual_rank": 9,
-            "actual_record": "4-7-0",
-            "true_record": "24-75-0",
-            "true_win_pct": 0.242,
-            "expected_wins": 2.67,
-            "pf": 1007.3
+            "team": "baldy",
+            "logo_url": "https://sleepercdn.com/avatars/thumbs/b3338675f635c2c1f42b469621d38ec6",
+            "actual_rank": 8,
+            "actual_record": "4-8-0",
+            "true_record": "41-67-0",
+            "true_win_pct": 0.38,
+            "expected_wins": 4.56,
+            "pf": 1328.95
         },
         {
             "team": "rkg23",
             "logo_url": "https://sleepercdn.com/avatars/thumbs/1aefabfa5b809f39930f5c30e4cb05de",
             "actual_rank": 10,
-            "actual_record": "1-10-0",
-            "true_record": "20-79-0",
-            "true_win_pct": 0.202,
-            "expected_wins": 2.22,
-            "pf": 992.05
+            "actual_record": "2-10-0",
+            "true_record": "25-83-0",
+            "true_win_pct": 0.231,
+            "expected_wins": 2.78,
+            "pf": 1113.05
+        },
+        {
+            "team": "Darkside12",
+            "logo_url": "https://sleepercdn.com/avatars/thumbs/8eb8f8bf999945d523f2c4033f70473e",
+            "actual_rank": 9,
+            "actual_record": "4-8-0",
+            "true_record": "24-84-0",
+            "true_win_pct": 0.222,
+            "expected_wins": 2.67,
+            "pf": 1092.2
         }
     ],
     "power_rankings": [
         {
-            "team": "Seattle Mudkipz",
-            "logo_url": "https://sleepercdn.com/avatars/thumbs/d7b22bd091ecba1cb1a8f0be604bd218",
-            "power_score": 139.34,
-            "streak": 5
-        },
-        {
-            "team": "To Infinity and Bijan",
-            "logo_url": "https://sleepercdn.com/avatars/thumbs/950ec1ee6010115a99db575200ce1765",
-            "power_score": 135.78,
-            "streak": 1
-        },
-        {
             "team": "malamorgan6",
             "logo_url": "https://sleepercdn.com/avatars/thumbs/4f4090e5e9c3941414db40a871e3e909",
-            "power_score": 134.78,
-            "streak": 2
+            "power_score": 151.56,
+            "streak": 3
         },
         {
             "team": "Chase & Chase",
             "logo_url": "https://sleepercdn.com/avatars/thumbs/82aec8e811b839b8ec25d7b458afd57b",
-            "power_score": 127.68,
-            "streak": 2
+            "power_score": 147.91,
+            "streak": 3
+        },
+        {
+            "team": "Seattle Mudkipz",
+            "logo_url": "https://sleepercdn.com/avatars/thumbs/d7b22bd091ecba1cb1a8f0be604bd218",
+            "power_score": 121.83,
+            "streak": -1
         },
         {
             "team": "JSN FC",
             "logo_url": "https://sleepercdn.com/avatars/thumbs/f3669911ca1dce15d7aad6af285ab2da",
-            "power_score": 124.9,
+            "power_score": 121.32,
+            "streak": 1
+        },
+        {
+            "team": "To Infinity and Bijan",
+            "logo_url": "https://sleepercdn.com/avatars/thumbs/950ec1ee6010115a99db575200ce1765",
+            "power_score": 120.66,
             "streak": -1
         },
         {
             "team": "YaySports!",
             "logo_url": "https://sleepercdn.com/avatars/thumbs/7572250c2fb084c434fed0e82229e183",
-            "power_score": 109.71,
-            "streak": -2
+            "power_score": 116.4,
+            "streak": 1
         },
         {
             "team": "Bear Jordan",
             "logo_url": "https://sleepercdn.com/avatars/thumbs/4f4090e5e9c3941414db40a871e3e909",
-            "power_score": 107.19,
-            "streak": 1
-        },
-        {
-            "team": "baldy",
-            "logo_url": "https://sleepercdn.com/avatars/thumbs/b3338675f635c2c1f42b469621d38ec6",
-            "power_score": 99.84,
-            "streak": -2
-        },
-        {
-            "team": "Darkside12",
-            "logo_url": "https://sleepercdn.com/avatars/thumbs/8eb8f8bf999945d523f2c4033f70473e",
-            "power_score": 90.31,
+            "power_score": 112.94,
             "streak": -1
         },
         {
             "team": "rkg23",
             "logo_url": "https://sleepercdn.com/avatars/thumbs/1aefabfa5b809f39930f5c30e4cb05de",
-            "power_score": 70.89,
-            "streak": -9
+            "power_score": 100.33,
+            "streak": 1
+        },
+        {
+            "team": "baldy",
+            "logo_url": "https://sleepercdn.com/avatars/thumbs/b3338675f635c2c1f42b469621d38ec6",
+            "power_score": 95.89,
+            "streak": -3
+        },
+        {
+            "team": "Darkside12",
+            "logo_url": "https://sleepercdn.com/avatars/thumbs/8eb8f8bf999945d523f2c4033f70473e",
+            "power_score": 85.7,
+            "streak": -2
         }
     ],
     "luck_quadrant": [
         {
             "team": "malamorgan6",
-            "pf": 126.4,
-            "pa": 116.56
+            "pf": 128.77,
+            "pa": 116.57
         },
         {
             "team": "Seattle Mudkipz",
-            "pf": 127.02,
-            "pa": 109.61
+            "pf": 126.67,
+            "pa": 113.12
         },
         {
             "team": "rkg23",
-            "pf": 90.19,
-            "pa": 112.08
+            "pf": 92.75,
+            "pa": 109.82
         },
         {
             "team": "To Infinity and Bijan",
-            "pf": 126.65,
-            "pa": 119.27
+            "pf": 124.67,
+            "pa": 123.54
         },
         {
             "team": "Chase & Chase",
-            "pf": 115.15,
-            "pa": 109.36
+            "pf": 119.76,
+            "pa": 108.82
         },
         {
             "team": "JSN FC",
-            "pf": 123.1,
-            "pa": 102.55
+            "pf": 122.2,
+            "pa": 101.59
         },
         {
             "team": "YaySports!",
-            "pf": 105.68,
-            "pa": 115.77
+            "pf": 109.52,
+            "pa": 116.35
         },
         {
             "team": "baldy",
-            "pf": 112.54,
-            "pa": 121.86
+            "pf": 110.75,
+            "pa": 121.07
         },
         {
             "team": "Darkside12",
-            "pf": 91.57,
-            "pa": 112.87
+            "pf": 91.02,
+            "pa": 113.55
         },
         {
             "team": "Bear Jordan",
-            "pf": 111.65,
-            "pa": 110.0
+            "pf": 112.06,
+            "pa": 113.74
         }
     ],
     "previous_matchups": [
         {
             "home": "malamorgan6",
-            "home_score": 122.4,
+            "home_score": 154.85,
             "home_rank": 3,
-            "away": "Darkside12",
-            "away_score": 86.85,
-            "away_rank": 9,
-            "matchup_type": "REGULAR"
-        },
-        {
-            "home": "Seattle Mudkipz",
-            "home_score": 124.3,
-            "home_rank": 2,
-            "away": "baldy",
-            "away_score": 115.6,
+            "away": "Bear Jordan",
+            "away_score": 116.65,
             "away_rank": 6,
             "matchup_type": "REGULAR"
         },
         {
-            "home": "rkg23",
-            "home_score": 83.9,
-            "home_rank": 10,
-            "away": "To Infinity and Bijan",
-            "away_score": 119.25,
-            "away_rank": 4,
-            "matchup_type": "REGULAR"
-        },
-        {
-            "home": "Chase & Chase",
-            "home_score": 130.25,
-            "home_rank": 5,
-            "away": "JSN FC",
-            "away_score": 99.2,
-            "away_rank": 1,
-            "matchup_type": "REGULAR"
-        },
-        {
-            "home": "YaySports!",
-            "home_score": 104.1,
-            "home_rank": 8,
-            "away": "Bear Jordan",
-            "away_score": 119.8,
-            "away_rank": 7,
-            "matchup_type": "REGULAR"
-        }
-    ],
-    "previous_week_median": 117.42,
-    "heartbreak_threshold": 124.3,
-    "current_matchups": [
-        {
-            "home": "malamorgan6",
-            "home_record": "8-3",
-            "away": "Bear Jordan",
-            "away_record": "5-6",
-            "matchup_type": "REGULAR"
-        },
-        {
             "home": "Seattle Mudkipz",
-            "home_record": "8-3",
+            "home_score": 122.8,
+            "home_rank": 2,
             "away": "YaySports!",
-            "away_record": "4-7",
+            "away_score": 151.7,
+            "away_rank": 8,
             "matchup_type": "REGULAR"
         },
         {
             "home": "rkg23",
-            "home_record": "1-10",
+            "home_score": 121.0,
+            "home_rank": 10,
             "away": "Darkside12",
-            "away_record": "4-7",
+            "away_score": 84.9,
+            "away_rank": 9,
             "matchup_type": "REGULAR"
         },
         {
             "home": "To Infinity and Bijan",
-            "home_record": "7-4",
+            "home_score": 102.8,
+            "home_rank": 4,
             "away": "Chase & Chase",
-            "away_record": "5-6",
+            "away_score": 170.55,
+            "away_rank": 5,
             "matchup_type": "REGULAR"
         },
         {
             "home": "JSN FC",
-            "home_record": "9-2",
+            "home_score": 112.3,
+            "home_rank": 1,
             "away": "baldy",
-            "away_record": "4-7",
+            "away_score": 91.05,
+            "away_rank": 7,
+            "matchup_type": "REGULAR"
+        }
+    ],
+    "previous_week_median": 118.83,
+    "heartbreak_threshold": 154.85,
+    "current_matchups": [
+        {
+            "home": "malamorgan6",
+            "home_record": "9-3",
+            "away": "YaySports!",
+            "away_record": "5-7",
+            "matchup_type": "REGULAR"
+        },
+        {
+            "home": "Seattle Mudkipz",
+            "home_record": "8-4",
+            "away": "JSN FC",
+            "away_record": "10-2",
+            "matchup_type": "REGULAR"
+        },
+        {
+            "home": "rkg23",
+            "home_record": "2-10",
+            "away": "Bear Jordan",
+            "away_record": "5-7",
+            "matchup_type": "REGULAR"
+        },
+        {
+            "home": "To Infinity and Bijan",
+            "home_record": "7-5",
+            "away": "baldy",
+            "away_record": "4-8",
+            "matchup_type": "REGULAR"
+        },
+        {
+            "home": "Chase & Chase",
+            "home_record": "6-6",
+            "away": "Darkside12",
+            "away_record": "4-8",
             "matchup_type": "REGULAR"
         }
     ],
@@ -310,62 +310,62 @@
         {
             "team": "JSN FC",
             "logo_url": "https://sleepercdn.com/avatars/thumbs/f3669911ca1dce15d7aad6af285ab2da",
-            "remaining_opponents": 3,
-            "sos_ppg": 122.07
+            "remaining_opponents": 2,
+            "sos_ppg": 125.67
         },
         {
             "team": "Seattle Mudkipz",
             "logo_url": "https://sleepercdn.com/avatars/thumbs/d7b22bd091ecba1cb1a8f0be604bd218",
-            "remaining_opponents": 3,
-            "sos_ppg": 118.39
-        },
-        {
-            "team": "To Infinity and Bijan",
-            "logo_url": "https://sleepercdn.com/avatars/thumbs/950ec1ee6010115a99db575200ce1765",
-            "remaining_opponents": 3,
-            "sos_ppg": 116.93
+            "remaining_opponents": 2,
+            "sos_ppg": 125.48
         },
         {
             "team": "malamorgan6",
             "logo_url": "https://sleepercdn.com/avatars/thumbs/4f4090e5e9c3941414db40a871e3e909",
-            "remaining_opponents": 3,
-            "sos_ppg": 114.78
+            "remaining_opponents": 2,
+            "sos_ppg": 118.09
         },
         {
-            "team": "YaySports!",
-            "logo_url": "https://sleepercdn.com/avatars/thumbs/7572250c2fb084c434fed0e82229e183",
-            "remaining_opponents": 3,
-            "sos_ppg": 114.53
-        },
-        {
-            "team": "baldy",
-            "logo_url": "https://sleepercdn.com/avatars/thumbs/b3338675f635c2c1f42b469621d38ec6",
-            "remaining_opponents": 3,
-            "sos_ppg": 113.77
-        },
-        {
-            "team": "Bear Jordan",
-            "logo_url": "https://sleepercdn.com/avatars/thumbs/4f4090e5e9c3941414db40a871e3e909",
-            "remaining_opponents": 3,
-            "sos_ppg": 110.58
-        },
-        {
-            "team": "Chase & Chase",
-            "logo_url": "https://sleepercdn.com/avatars/thumbs/82aec8e811b839b8ec25d7b458afd57b",
-            "remaining_opponents": 3,
-            "sos_ppg": 109.96
+            "team": "To Infinity and Bijan",
+            "logo_url": "https://sleepercdn.com/avatars/thumbs/950ec1ee6010115a99db575200ce1765",
+            "remaining_opponents": 2,
+            "sos_ppg": 116.47
         },
         {
             "team": "Darkside12",
             "logo_url": "https://sleepercdn.com/avatars/thumbs/8eb8f8bf999945d523f2c4033f70473e",
-            "remaining_opponents": 3,
-            "sos_ppg": 105.96
+            "remaining_opponents": 2,
+            "sos_ppg": 115.25
         },
         {
             "team": "rkg23",
             "logo_url": "https://sleepercdn.com/avatars/thumbs/1aefabfa5b809f39930f5c30e4cb05de",
-            "remaining_opponents": 3,
-            "sos_ppg": 102.97
+            "remaining_opponents": 2,
+            "sos_ppg": 110.79
+        },
+        {
+            "team": "YaySports!",
+            "logo_url": "https://sleepercdn.com/avatars/thumbs/7572250c2fb084c434fed0e82229e183",
+            "remaining_opponents": 2,
+            "sos_ppg": 110.76
+        },
+        {
+            "team": "baldy",
+            "logo_url": "https://sleepercdn.com/avatars/thumbs/b3338675f635c2c1f42b469621d38ec6",
+            "remaining_opponents": 2,
+            "sos_ppg": 107.84
+        },
+        {
+            "team": "Bear Jordan",
+            "logo_url": "https://sleepercdn.com/avatars/thumbs/4f4090e5e9c3941414db40a871e3e909",
+            "remaining_opponents": 2,
+            "sos_ppg": 106.26
+        },
+        {
+            "team": "Chase & Chase",
+            "logo_url": "https://sleepercdn.com/avatars/thumbs/82aec8e811b839b8ec25d7b458afd57b",
+            "remaining_opponents": 2,
+            "sos_ppg": 101.54
         }
     ]
 }
