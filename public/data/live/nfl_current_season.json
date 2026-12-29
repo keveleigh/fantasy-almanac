@@ -1,6 +1,6 @@
 {
     "year": 2026,
-    "week": 15,
+    "week": 16,
     "season_complete": false,
     "playoff_team_count": 6,
     "champion": null,
@@ -223,94 +223,96 @@
     "previous_matchups": [
         {
             "home": "malamorgan6",
-            "home_score": 92.75,
-            "home_rank": 2,
-            "away": "Seattle Mudkipz",
-            "away_score": 134.8,
-            "away_rank": 3,
-            "matchup_type": "REGULAR"
+            "home_score": 112.55,
+            "home_rank": 3,
+            "away": "Bear Jordan",
+            "away_score": 108.65,
+            "away_rank": 6,
+            "matchup_type": "PLAYOFF"
         },
         {
             "home": "rkg23",
-            "home_score": 124.5,
+            "home_score": 124.6,
             "home_rank": 10,
             "away": "YaySports!",
-            "away_score": 90.8,
+            "away_score": 118.35,
             "away_rank": 7,
-            "matchup_type": "REGULAR"
+            "matchup_type": "CONSOLATION"
         },
         {
             "home": "To Infinity and Bijan",
-            "home_score": 103.25,
-            "home_rank": 4,
-            "away": "JSN FC",
-            "away_score": 163.6,
-            "away_rank": 1,
-            "matchup_type": "REGULAR"
-        },
-        {
-            "home": "Chase & Chase",
-            "home_score": 150.65,
+            "home_score": 117.4,
             "home_rank": 5,
-            "away": "Bear Jordan",
-            "away_score": 114.3,
-            "away_rank": 6,
-            "matchup_type": "REGULAR"
+            "away": "Chase & Chase",
+            "away_score": 136.35,
+            "away_rank": 4,
+            "matchup_type": "PLAYOFF"
         },
         {
             "home": "baldy",
-            "home_score": 117.9,
+            "home_score": 120.8,
             "home_rank": 8,
             "away": "Darkside12",
-            "away_score": 140.8,
+            "away_score": 80.55,
             "away_rank": 9,
-            "matchup_type": "REGULAR"
+            "matchup_type": "CONSOLATION"
+        },
+        {
+            "home": "Seattle Mudkipz",
+            "home_score": 93.25,
+            "home_rank": 2,
+            "away": "BYE",
+            "away_score": 0.0,
+            "away_rank": 99,
+            "matchup_type": "PLAYOFF_BYE"
+        },
+        {
+            "home": "JSN FC",
+            "home_score": 106.05,
+            "home_rank": 1,
+            "away": "BYE",
+            "away_score": 0.0,
+            "away_rank": 99,
+            "matchup_type": "PLAYOFF_BYE"
         }
     ],
-    "previous_week_median": 121.2,
-    "heartbreak_threshold": 150.65,
+    "previous_week_median": 117.88,
+    "heartbreak_threshold": 124.6,
     "current_matchups": [
         {
             "home": "malamorgan6",
             "home_record": "9-5",
-            "away": "Bear Jordan",
-            "away_record": "6-8",
+            "away": "Seattle Mudkipz",
+            "away_record": "9-5",
             "matchup_type": "PLAYOFF"
         },
         {
             "home": "rkg23",
             "home_record": "3-11",
-            "away": "YaySports!",
-            "away_record": "6-8",
+            "away": "baldy",
+            "away_record": "5-9",
             "matchup_type": "CONSOLATION"
         },
         {
             "home": "To Infinity and Bijan",
             "home_record": "7-7",
-            "away": "Chase & Chase",
-            "away_record": "8-6",
+            "away": "Bear Jordan",
+            "away_record": "6-8",
+            "matchup_type": "PLAYOFF_CONSOLATION"
+        },
+        {
+            "home": "Chase & Chase",
+            "home_record": "8-6",
+            "away": "JSN FC",
+            "away_record": "12-2",
             "matchup_type": "PLAYOFF"
         },
         {
-            "home": "baldy",
-            "home_record": "5-9",
+            "home": "YaySports!",
+            "home_record": "6-8",
             "away": "Darkside12",
             "away_record": "5-9",
             "matchup_type": "CONSOLATION"
-        },
-        {
-            "home": "Seattle Mudkipz",
-            "home_record": "9-5",
-            "away": "BYE",
-            "away_record": "-",
-            "matchup_type": "PLAYOFF_BYE"
-        },
-        {
-            "home": "JSN FC",
-            "home_record": "12-2",
-            "away": "BYE",
-            "away_record": "-",
-            "matchup_type": "PLAYOFF_BYE"
         }
     ],
     "remaining_sos": []
